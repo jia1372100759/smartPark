@@ -1,5 +1,6 @@
 module.exports = {
-    configureWebpack: {
+    publicPath: './', 
+    configureWebpack: { 
       devServer: {
         hot: false,
         liveReload: false,
